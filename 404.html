@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FAF8F5">
+<title>Page not found | Sara Pascual Pascual</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF8F5;--ink:#4f403b;--muted:#71635c;--accent:#8d7060;--dot:#b18a79;--line:#e4d8cf;--blue:#e3eaf3;--rose:#f1e1e5;--lavender:#eae5f2}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{min-height:100vh;font-family:Sora,system-ui,sans-serif;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;overflow-x:hidden;position:relative}
+.blob{position:absolute;border-radius:50%;z-index:0;pointer-events:none}
+.b1{width:min(520px,80vw);aspect-ratio:1;right:-12vw;top:-14vw;background:var(--blue)}
+.b2{width:min(360px,60vw);aspect-ratio:1;left:-10vw;bottom:-12vw;background:var(--rose)}
+.b3{width:min(220px,40vw);aspect-ratio:1;right:8vw;bottom:10vh;background:var(--lavender)}
+header,main{position:relative;z-index:1}
+header{padding:28px clamp(16px,6vw,88px)}
+.brand{font-weight:700;font-size:1.55rem;letter-spacing:-.13em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--dot)}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(16px,6vw,88px) 12vh;max-width:900px}
+.code{font-size:.85rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 18px}
+h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.05;font-weight:600;letter-spacing:-.035em;margin:0}
+p.lead{font-size:clamp(1rem,2.2vw,1.2rem);line-height:1.6;color:var(--muted);margin:22px 0 0;max-width:36em}
+.es{margin-top:10px!important;font-size:1rem!important}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font:inherit;font-size:.95rem;font-weight:600;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:transparent;transition:background .2s,color .2s}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.primary:hover{background:var(--accent);border-color:var(--accent)}
+.btn:focus-visible,.brand:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="blob b3" aria-hidden="true"></div>
+<header><a class="brand" href="/" aria-label="Sara Pascual Pascual, home">SP<span>.</span></a></header>
+<main>
+<p class="code">Error 404</p>
+<h1>This page doesn’t exist.</h1>
+<p class="lead">The link may be outdated or mistyped. Everything is still on the main portfolio.</p>
+<p class="lead es" lang="es">Esta página no existe. Puede que el enlace esté desactualizado o mal escrito; todo el contenido sigue en el portfolio.</p>
+<div class="actions">
+<a class="btn primary" href="/">Go to portfolio · Ir al portfolio</a>
+<a class="btn" href="/#experience">Experience · Experiencia</a>
+<a class="btn" href="https://www.linkedin.com/in/sara-pascual-pascual/" rel="noopener">LinkedIn ↗</a>
+</div>
+</main>
+</body>
+</html>
