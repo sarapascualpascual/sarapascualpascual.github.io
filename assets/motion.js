@@ -48,3 +48,10 @@ explainPause();
 reduce.addEventListener?.("change",()=>setTimeout(explainPause));
 $("language")?.addEventListener("click",()=>setTimeout(explainPause));
 })();
+
+// Experience chart: draw the role bars once when the intro scrolls into view.
+(()=>{
+const chart=document.querySelector(".intro-chart");if(!chart)return;
+if(matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window)){chart.classList.add("is-drawn");return}
+const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){chart.classList.add("is-drawn");io.disconnect()}},{threshold:.3});io.observe(chart);
+})();
