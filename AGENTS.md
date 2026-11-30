@@ -19,7 +19,7 @@ Son criterios de aceptación de cualquier cambio que cree o modifique interfaz. 
 
 ## Estándar ampliado de calidad de producto (CEO, 30/11/2026)
 
-La fuente canónica es `standards/PRODUCT_QUALITY_STANDARD.md` del repo de Studio (`sarapascualpascual/studio`; en local, `~/Developer/studio`). Allí están el detalle, los valores de referencia y cómo verificar cada ID. Aquí se aplican como criterios de aceptación, con verificación real a 390, 820 y 1440 px y con `prefers-reduced-motion`.
+La fuente canónica es `standards/PRODUCT_QUALITY_STANDARD.md` del repo de Studio (`sarapascualpascual/studio`; en local, `~/Developer/studio`). Mientras STU-66 (studio#4) no esté en `main`, léelo con `git -C ~/Developer/studio show origin/STU-66-ux-principles:standards/PRODUCT_QUALITY_STANDARD.md`. Allí están el detalle, los valores de referencia y cómo verificar cada ID. Aquí se aplican como criterios de aceptación, con verificación real a 390, 820 y 1440 px y con `prefers-reduced-motion`.
 
 - **MOT-01…14, motion:**
   - Feedback en menos de 100 ms y resultado percibido en 400 ms como máximo, con pulso de éxito discreto.
