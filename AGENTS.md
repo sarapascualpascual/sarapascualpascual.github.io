@@ -21,7 +21,7 @@ Son criterios de aceptación de cualquier cambio que cree o modifique interfaz. 
 
 La fuente canónica es `standards/PRODUCT_QUALITY_STANDARD.md` del repo de Studio (`sarapascualpascual/studio`; en local, `~/Developer/studio`). Mientras STU-66 (studio#4) no esté en `main`, léelo con `git -C ~/Developer/studio show origin/STU-66-ux-principles:standards/PRODUCT_QUALITY_STANDARD.md`. Allí están el detalle, los valores de referencia y cómo verificar cada ID. Aquí se aplican como criterios de aceptación, con verificación real a 390, 820 y 1440 px y con `prefers-reduced-motion`.
 
-- **MOT-01…14, motion:**
+- **MOT-01…24, motion y principios de animación** (staging, pose a pose, slow in/out, squash and stretch y anticipación solo en gestos directos o hitos poco frecuentes, seguimiento y arcos, acción secundaria, ritmo ágil, feedback exagerado solo en momentos clave, solid drawing, appeal) **y LAW-01…06, leyes de UX** (Fitts con áreas grandes, Hick, Miller, Doherty 400 ms, Postel: entrada tolerante, salida canónica, nada descartado en silencio; Jakob). Reglas base de motion:
   - Feedback en menos de 100 ms y resultado percibido en 400 ms como máximo, con pulso de éxito discreto.
   - Expandir el elemento en lugar de sustituirlo.
   - Desplegables de 150 a 250 ms; las salidas, más rápidas que las entradas.
@@ -71,7 +71,7 @@ La fuente canónica es `standards/PRODUCT_QUALITY_STANDARD.md` del repo de Studi
   - Las solicitudes se preparan como borrador y se envían solo con autorización.
 - **Bloquean la entrega:**
   - UX-02, UX-03, UX-07 y UX-09.
-  - MOT-12.
+  - MOT-12 y LAW-05.
   - CAT-02, CAT-03 y CAT-10.
   - LCH-05 y LCH-07.
 
