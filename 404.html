@@ -13,14 +13,16 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FAF8F5;--ink:#4f403b;--muted:#71635c;--accent:#8d7060;--dot:#b18a79;--line:#e4d8cf;--blue:#e3eaf3;--rose:#f1e1e5;--lavender:#eae5f2}
+:root{--bg:#FAF8F5;--ink:#4f403b;--muted:#71635c;--accent:#8d7060;--dot:#b18a79;--line:#e4d8cf;--grid-major:#4f403b14;--grid-minor:#4f403b0a}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%}
 body{min-height:100vh;font-family:Sora,system-ui,sans-serif;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;overflow-x:hidden;position:relative}
-.blob{position:absolute;border-radius:50%;z-index:0;pointer-events:none}
-.b1{width:min(520px,80vw);aspect-ratio:1;right:-12vw;top:-14vw;background:var(--blue)}
-.b2{width:min(360px,60vw);aspect-ratio:1;left:-10vw;bottom:-12vw;background:var(--rose)}
-.b3{width:min(220px,40vw);aspect-ratio:1;right:8vw;bottom:10vh;background:var(--lavender)}
+.grid{position:absolute;inset:0;z-index:0;pointer-events:none;
+background-image:linear-gradient(var(--grid-major) 1px,transparent 1px),linear-gradient(90deg,var(--grid-major) 1px,transparent 1px),linear-gradient(var(--grid-minor) 1px,transparent 1px),linear-gradient(90deg,var(--grid-minor) 1px,transparent 1px);
+background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-position:-1px -1px;
+-webkit-mask-image:linear-gradient(100deg,transparent 30%,#000 75%);mask-image:linear-gradient(100deg,transparent 30%,#000 75%)}
+.meta{position:absolute;z-index:1;right:clamp(16px,6vw,88px);bottom:28px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-variant-numeric:tabular-nums}
+.code{display:flex;align-items:center;gap:14px}.code::after{content:"";width:56px;height:1px;background:var(--dot)}
 header,main{position:relative;z-index:1}
 header{padding:28px clamp(16px,6vw,88px)}
 .brand{font-weight:700;font-size:1.55rem;letter-spacing:-.13em;color:var(--ink);text-decoration:none}
@@ -40,7 +42,7 @@ p.lead{font-size:clamp(1rem,2.2vw,1.2rem);line-height:1.6;color:var(--muted);mar
 </style>
 </head>
 <body>
-<div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="blob b3" aria-hidden="true"></div>
+<div class="grid" aria-hidden="true"></div>
 <header><a class="brand" href="/" aria-label="Sara Pascual Pascual, home">SP<span>.</span></a></header>
 <main>
 <p class="code">Error 404</p>
@@ -53,5 +55,6 @@ p.lead{font-size:clamp(1rem,2.2vw,1.2rem);line-height:1.6;color:var(--muted);mar
 <a class="btn" href="https://www.linkedin.com/in/sara-pascual-pascual/" rel="noopener">LinkedIn ↗</a>
 </div>
 </main>
+<p class="meta" aria-hidden="true">HTTP 404 · Not found</p>
 </body>
 </html>
