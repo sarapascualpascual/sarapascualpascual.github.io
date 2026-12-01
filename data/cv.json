@@ -1,0 +1,1442 @@
+{
+  "$comment": "Fuente única del CV. Edita este archivo y ejecuta `node scripts/build.mjs` (o deja que lo haga GitHub Actions). Textos bilingües: {en, es}. Fechas: AAAA-MM. Un puesto sin `end` es actual.",
+  "site": {
+    "url": "https://sarapascualpascual.github.io/",
+    "title": "Sara Pascual Pascual | Professional Portfolio",
+    "description": "Explore my academic background, professional certifications, career experience and technical expertise across aerospace engineering, technology and product strategy.",
+    "ogImageAlt": "Sara Pascual Pascual, professional portfolio: aerospace engineering, technology, product management and entrepreneurship",
+    "locale": "en_GB",
+    "altLocale": "es_ES"
+  },
+  "person": {
+    "name": "Sara Pascual Pascual",
+    "location": "Madrid, Spain",
+    "coords": "40.42°N · 3.70°W",
+    "yearsOfExperience": 8,
+    "linkedin": "https://www.linkedin.com/in/sara-pascual-pascual/",
+    "sameAs": [
+      "https://www.linkedin.com/in/sara-pascual-pascual/",
+      "https://sarapascualstudio.com/"
+    ],
+    "knowsAbout": [
+      "Aerospace engineering",
+      "Global Navigation Satellite Systems (GNSS)",
+      "EGNOS",
+      "Safety-critical systems",
+      "Air navigation",
+      "Product strategy",
+      "Product management",
+      "Stakeholder management",
+      "Entrepreneurship"
+    ],
+    "heroContext": {
+      "en": "Aerospace engineer working on GNSS and EGNOS service evolution — and building digital products as founder of Cuentum.",
+      "es": "Ingeniera aeroespacial en la evolución de los servicios GNSS y EGNOS, y fundadora de Cuentum, donde crea productos digitales."
+    },
+    "heroHighlights": [
+      {
+        "label": {
+          "en": "Founder · 2026",
+          "es": "Fundadora · 2026"
+        },
+        "title": "Cuentum",
+        "x": "62%",
+        "y": "20%"
+      },
+      {
+        "label": {
+          "en": "Current · ESSP SAS",
+          "es": "Actual · ESSP SAS"
+        },
+        "title": "Service Evolution Engineer",
+        "x": "40%",
+        "y": "60%"
+      }
+    ],
+    "careerLead": {
+      "en": "Senior Aerospace Engineer with {years}+ years of experience across safety-critical aerospace, service evolution, R&D, technical consulting and software products. Currently working on the evolution of EGNOS services, with responsibility for contingency management, operational impact assessment, service-related decision-making and communications, while contributing to service roadmapping and multidisciplinary stakeholder coordination.",
+      "es": "Ingeniera aeroespacial sénior con más de {years} años de experiencia en el sector aeroespacial crítico para la seguridad, evolución de servicios, I+D, consultoría técnica y productos de software. Actualmente trabajo en la evolución de los servicios EGNOS, con responsabilidad en la gestión de contingencias, la evaluación del impacto operativo, la toma de decisiones relacionadas con el servicio y las comunicaciones, además de contribuir a la planificación de la evolución del servicio y la coordinación multidisciplinar de las partes interesadas."
+    },
+    "about": [
+      {
+        "en": "Senior Aerospace Engineer with {years}+ years of experience in safety-critical environments, combining a strong engineering background with service evolution, operational decision-making and stakeholder coordination.",
+        "es": "Ingeniera aeroespacial sénior con más de {years} años de experiencia en entornos críticos para la seguridad, combinando una sólida formación en ingeniería con la evolución de servicios, la toma de decisiones operativas y la coordinación de partes interesadas."
+      },
+      {
+        "en": "At ESSP, I work on the evolution of EGNOS, Europe’s Satellite-Based Augmentation System. I am responsible for contingency management activities, assessing their operational impact, determining how they affect service provision and defining the appropriate service response and applicability.",
+        "es": "En ESSP trabajo en la evolución de EGNOS, el sistema europeo de aumentación basado en satélites. Soy responsable de las actividades de gestión de contingencias, evaluando su impacto operativo, determinando cómo afectan a la prestación del servicio y definiendo la respuesta y aplicabilidad adecuadas."
+      },
+      {
+        "en": "I also develop and issue service and technical communications related to contingencies and operational events, while coordinating with technical, operational and external stakeholders and contributing to service roadmapping, change implementation and continuous improvement.",
+        "es": "También elaboro y emito comunicaciones de servicio y técnicas relativas a contingencias y eventos operativos, coordinándome con partes interesadas técnicas, operativas y externas y contribuyendo a la planificación de la evolución del servicio, la implantación de cambios y la mejora continua."
+      },
+      {
+        "en": "My previous experience includes Verification and Validation for Airbus commercial aircraft, R&D of Airborne Wind Energy Systems, engineering modelling and simulation, and software product consulting.",
+        "es": "Mi experiencia previa incluye verificación y validación de aeronaves comerciales de Airbus, I+D de sistemas de energía eólica aerotransportada, modelado y simulación de ingeniería y consultoría de productos de software."
+      },
+      {
+        "en": "My multidisciplinary background enables me to understand complex technical environments while focusing on service evolution, operational needs, stakeholder coordination and long-term strategy.",
+        "es": "Mi trayectoria multidisciplinar me permite comprender entornos técnicos complejos, centrándome en la evolución del servicio, las necesidades operativas, la coordinación de partes interesadas y la estrategia a largo plazo."
+      }
+    ]
+  },
+  "degree": {
+    "title": {
+      "en": "Aerospace Engineering",
+      "es": "Ingeniería Aeroespacial"
+    },
+    "detail": {
+      "en": "Bachelor’s degree · Air Navigation",
+      "es": "Grado · Navegación Aérea"
+    },
+    "institution": "Universidad Rey Juan Carlos",
+    "years": "2013–2019",
+    "credentialName": "Bachelor's degree in Aerospace Engineering (Air Navigation)"
+  },
+  "categories": [
+    {
+      "key": "Aerospace",
+      "es": "Aeroespacial",
+      "tone": "blue",
+      "icon": "<circle cx=\"40\" cy=\"40\" r=\"26\"/><ellipse cx=\"40\" cy=\"40\" rx=\"36\" ry=\"13\" transform=\"rotate(-38 40 40)\"/><circle cx=\"63\" cy=\"18\" r=\"4\" fill=\"currentColor\"/>"
+    },
+    {
+      "key": "Product",
+      "es": "Producto",
+      "tone": "lavender",
+      "icon": "<rect x=\"14\" y=\"12\" width=\"52\" height=\"52\" rx=\"13\"/><rect x=\"26\" y=\"24\" width=\"40\" height=\"40\" rx=\"10\"/><path d=\"M14 40h52M40 12v52\"/>"
+    },
+    {
+      "key": "Leadership",
+      "es": "Liderazgo",
+      "tone": "rose",
+      "icon": "<circle cx=\"40\" cy=\"22\" r=\"10\"/><circle cx=\"20\" cy=\"45\" r=\"10\"/><circle cx=\"60\" cy=\"45\" r=\"10\"/><path d=\"M40 32v18M20 55l20 13 20-13M20 35l20-13 20 13\"/>"
+    },
+    {
+      "key": "Management",
+      "es": "Gestión",
+      "tone": "sand",
+      "icon": "<path d=\"M14 65V16M14 65h54M26 54V43h10v11zm17 0V32h10v22zm17 0V20h10v34z\"/><path d=\"m22 34 19-16 20-8\"/>"
+    },
+    {
+      "key": "Technology",
+      "es": "Tecnología",
+      "tone": "blue",
+      "icon": "<rect x=\"20\" y=\"20\" width=\"40\" height=\"40\" rx=\"6\"/><rect x=\"30\" y=\"30\" width=\"20\" height=\"20\" rx=\"2\"/><path d=\"M30 10v10M50 10v10M30 60v10M50 60v10M10 30h10M10 50h10M60 30h10M60 50h10\"/>"
+    }
+  ],
+  "institutions": [
+    {
+      "name": "CAA International – Part of the UK CAA",
+      "logo": "assets/logos/caa-international.png"
+    },
+    {
+      "name": "University of California, Irvine Division of Continuing Education",
+      "logo": "assets/logos/uci-dce.png"
+    },
+    {
+      "name": "London School of Economics and Political Science (LSE)",
+      "logo": "assets/logos/lse.svg"
+    },
+    {
+      "name": "Google España",
+      "logo": "assets/logos/google.svg"
+    },
+    {
+      "name": "MTF Institute",
+      "logo": "assets/logos/mtf-institute.jpg"
+    },
+    {
+      "name": "Harvard Business Impact Education",
+      "logo": "assets/logos/harvard-business-impact.png"
+    },
+    {
+      "name": "Cambridge Judge Business School",
+      "logo": "assets/logos/cambridge-judge.png"
+    },
+    {
+      "name": "EUROCONTROL",
+      "logo": "assets/logos/eurocontrol.svg"
+    },
+    {
+      "name": "GNSS Academy",
+      "logo": "assets/logos/gnss-academy.jpg"
+    },
+    {
+      "name": "Pendo",
+      "logo": "assets/logos/pendo.webp"
+    },
+    {
+      "name": "Product School",
+      "logo": "assets/logos/product-school.jpg"
+    },
+    {
+      "name": "Dassault Systèmes",
+      "logo": "assets/logos/dassault-systemes.svg"
+    },
+    {
+      "name": "CITHE",
+      "logo": "assets/logos/cithe.jpg"
+    }
+  ],
+  "credentials": [
+    {
+      "title": "Risk Monitoring & Safety Performance",
+      "institution": "CAA International – Part of the UK CAA",
+      "category": "Aerospace",
+      "date": "2026-11",
+      "featured": true,
+      "skills": [
+        "Risk Assessment",
+        "Safety Performance Analysis",
+        "Safety Performance Indicators (SPIs)",
+        "Data Analysis",
+        "Safety Performance Monitoring",
+        "Safety Management Systems (SMS)",
+        "Risk Modeling",
+        "Barrier Risk Modelling",
+        "Hazard Identification",
+        "Risk Management"
+      ]
+    },
+    {
+      "title": "Initiating and Planning Projects",
+      "institution": "University of California, Irvine Division of Continuing Education",
+      "category": "Management",
+      "date": "2026-10",
+      "featured": true,
+      "skills": [
+        "Project Management",
+        "Project Planning",
+        "Stakeholder Engagement",
+        "Scope Management",
+        "Work Breakdown Structure (WBS)"
+      ]
+    },
+    {
+      "title": "Communicating with Power and Impact",
+      "institution": "London School of Economics and Political Science (LSE)",
+      "category": "Leadership",
+      "date": "2026-08",
+      "featured": true,
+      "skills": [
+        "Stakeholder Management",
+        "Executive-level Communication",
+        "Technical Communication"
+      ]
+    },
+    {
+      "title": "Executive Diploma in Technology Management",
+      "institution": "MTF Institute",
+      "category": "Management",
+      "date": "2026-07",
+      "skills": [
+        "Project Management"
+      ]
+    },
+    {
+      "title": "Time Management",
+      "institution": "Harvard Business Impact Education",
+      "category": "Leadership",
+      "date": "2026-07",
+      "featured": true,
+      "skills": [
+        "Time Management"
+      ]
+    },
+    {
+      "title": "Career Development and Growth",
+      "institution": "Harvard Business Impact Education",
+      "category": "Leadership",
+      "date": "2026-07"
+    },
+    {
+      "title": "From Aspiration to Action: Sustainability Impact",
+      "institution": "Cambridge Judge Business School",
+      "category": "Leadership",
+      "date": "2026-07",
+      "featured": true,
+      "skills": [
+        "Sustainability"
+      ]
+    },
+    {
+      "title": "Professional Diploma in Agile and Project Management",
+      "institution": "MTF Institute",
+      "category": "Management",
+      "date": "2025-08",
+      "skills": [
+        "Project Management",
+        "Stakeholder Management"
+      ]
+    },
+    {
+      "title": "Inside ATM [GEN-ATM-INTRO]",
+      "institution": "EUROCONTROL",
+      "category": "Aerospace",
+      "date": "2025-03",
+      "skills": [
+        "Air Navigation",
+        "Aviation"
+      ]
+    },
+    {
+      "title": "GNSS Awareness – SBAS",
+      "institution": "GNSS Academy",
+      "category": "Aerospace",
+      "date": "2025-01",
+      "skills": [
+        "Global Navigation Satellite System (GNSS)",
+        "EGNOS",
+        "Satellite-Based Augmentation Systems (SBAS)"
+      ]
+    },
+    {
+      "title": "AI for Product Management",
+      "institution": "Pendo",
+      "category": "Product",
+      "date": "2024-06",
+      "publicUrl": "https://www.credly.com/badges/2249a550-bf1f-4157-aa3c-b160e1a735b1/public_url",
+      "skills": [
+        "Product Management",
+        "Product Strategy"
+      ]
+    },
+    {
+      "title": "Product-led Certification",
+      "institution": "Pendo",
+      "category": "Product",
+      "date": "2024-04",
+      "publicUrl": "https://www.credly.com/badges/50690358-7f3b-4479-a38b-9afd4b02359d/public_url",
+      "skills": [
+        "Product Management",
+        "Product Strategy"
+      ]
+    },
+    {
+      "title": "Product Analytics Certification",
+      "institution": "Pendo",
+      "category": "Product",
+      "date": "2024-03",
+      "publicUrl": "https://www.credly.com/badges/78a7e3a4-a991-452d-af57-4e7ebfc9347f/public_url",
+      "skills": [
+        "Product Management",
+        "Product Analytics"
+      ]
+    },
+    {
+      "title": "Product Management Basics Certification",
+      "institution": "Pendo",
+      "category": "Product",
+      "date": "2024-02",
+      "publicUrl": "https://www.credly.com/badges/bbdc4392-fd73-4ea1-bf50-6cc68acae8ca/public_url",
+      "skills": [
+        "Product Management"
+      ]
+    },
+    {
+      "title": "Product Analytics Micro-Certification",
+      "institution": "Product School",
+      "category": "Product",
+      "date": "2023-12",
+      "skills": [
+        "Product Management",
+        "Product Analytics"
+      ]
+    },
+    {
+      "title": "Product-Led Growth Micro-Certification",
+      "institution": "Product School",
+      "category": "Product",
+      "date": "2023-12",
+      "skills": [
+        "Product Management",
+        "Product Strategy"
+      ]
+    },
+    {
+      "title": "Product Roadmapping Micro-Certification",
+      "institution": "Product School",
+      "category": "Product",
+      "date": "2023-12",
+      "skills": [
+        "Product Management",
+        "Product Road Mapping"
+      ]
+    },
+    {
+      "title": "Product Strategy Micro-Certification",
+      "institution": "Product School",
+      "category": "Product",
+      "date": "2023-12",
+      "skills": [
+        "Product Management",
+        "Product Strategy"
+      ]
+    },
+    {
+      "title": "SysML and MagicGrid using CATIA Magic Software",
+      "institution": "Dassault Systèmes",
+      "category": "Aerospace",
+      "date": "2023-06",
+      "skills": [
+        "Model-based Systems Engineering (MBSE)",
+        "SysML",
+        "MagicGrid",
+        "Unified Modeling Language (UML)",
+        "3DEXPERIENCE"
+      ]
+    },
+    {
+      "title": "Mobile Applications Development Course",
+      "institution": "Google España",
+      "category": "Technology",
+      "date": "2020-06",
+      "skills": [
+        "Software Development",
+        "Mobile Application Development"
+      ]
+    },
+    {
+      "title": "EASA Part 21 Regulation",
+      "institution": "CITHE",
+      "category": "Aerospace",
+      "date": "2017-06",
+      "skills": [
+        "Aviation",
+        "Aerospace Engineering"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "cuentum",
+      "company": "Cuentum",
+      "chartLabel": "Cuentum",
+      "tone": "lavender",
+      "start": "2026-08",
+      "companyUrl": "https://cuentum.app/",
+      "logo": {
+        "src": "assets/logos/cuentum.png",
+        "width": 192,
+        "height": 192
+      },
+      "title": {
+        "en": "Founder & Product Lead",
+        "es": "Fundadora y responsable de producto"
+      },
+      "location": {
+        "en": "Madrid, Community of Madrid, Spain · Hybrid",
+        "es": "Madrid, Comunidad de Madrid, España · Híbrido"
+      },
+      "type": {
+        "en": "Self-employed",
+        "es": "Por cuenta propia"
+      },
+      "description": {
+        "en": "Created Cuentum, a privacy-first personal finance app that helps people organize expenses, plan ahead and understand their financial situation without connecting their bank account.",
+        "es": "Creé Cuentum, una aplicación de finanzas personales centrada en la privacidad que ayuda a organizar gastos, planificar y comprender la situación financiera sin conectar la cuenta bancaria."
+      },
+      "bullets": [],
+      "skills": [
+        "Product Strategy",
+        "Software as a Service (SaaS)",
+        "Entrepreneurship",
+        "User Experience (UX)",
+        "Financial Planning",
+        "Personal Finance"
+      ]
+    },
+    {
+      "id": "essp",
+      "company": "ESSP SAS",
+      "chartLabel": "ESSP SAS",
+      "tone": "blue",
+      "start": "2023-10",
+      "logo": {
+        "src": "assets/logos/essp.png",
+        "width": 256,
+        "height": 150
+      },
+      "title": {
+        "en": "Service Evolution Engineer",
+        "es": "Ingeniera de evolución del servicio"
+      },
+      "location": {
+        "en": "Torrejón de Ardoz, Community of Madrid, Spain · Hybrid",
+        "es": "Torrejón de Ardoz, Comunidad de Madrid, España · Híbrido"
+      },
+      "type": {
+        "en": "Full-time",
+        "es": "Jornada completa"
+      },
+      "bullets": [
+        {
+          "en": "Contribute to the evolution and operational continuity of EGNOS services within a safety-critical environment.",
+          "es": "Contribuir a la evolución y continuidad operativa de los servicios EGNOS en un entorno crítico para la seguridad."
+        },
+        {
+          "en": "Lead contingency management activities, assessing their impact on EGNOS services and defining the appropriate operational response and service applicability.",
+          "es": "Liderar las actividades de gestión de contingencias, evaluando su impacto en los servicios EGNOS y definiendo la respuesta operativa y la aplicabilidad del servicio adecuadas."
+        },
+        {
+          "en": "Make operational decisions on how contingencies affect service provision, based on system and service information.",
+          "es": "Tomar decisiones operativas sobre cómo afectan las contingencias a la prestación del servicio, basándose en información del sistema y del servicio."
+        },
+        {
+          "en": "Develop and issue service and technical communications related to contingencies and operational events for internal and external stakeholders.",
+          "es": "Elaborar y emitir comunicaciones de servicio y técnicas relacionadas con contingencias y eventos operativos para partes interesadas internas y externas."
+        },
+        {
+          "en": "Coordinate multidisciplinary activities involving technical, operational and external stakeholders.",
+          "es": "Coordinar actividades multidisciplinares con partes interesadas técnicas, operativas y externas."
+        },
+        {
+          "en": "Support service roadmapping, change implementation and continuous improvement.",
+          "es": "Apoyar la planificación de la evolución del servicio, la implantación de cambios y la mejora continua."
+        }
+      ],
+      "skills": [
+        "Product Strategy",
+        "Stakeholder Management",
+        "Safety-critical Systems",
+        "Service Strategy",
+        "Product Road Mapping",
+        "Global Navigation Satellite System (GNSS)",
+        "EGNOS",
+        "Service Evolution",
+        "Satellite-Based Augmentation Systems (SBAS)",
+        "Air Navigation",
+        "Aviation",
+        "Operational Decision-Making",
+        "Contingency Management",
+        "Operational Resilience",
+        "Technical Communication",
+        "Procedure Development",
+        "Technical Documentation"
+      ]
+    },
+    {
+      "id": "wind",
+      "company": "The CT Engineering Group",
+      "chartLabel": "CT · R&D",
+      "tone": "rose",
+      "start": "2021-11",
+      "end": "2023-10",
+      "logo": {
+        "src": "assets/logos/ct-engineering.png",
+        "width": 256,
+        "height": 255
+      },
+      "title": {
+        "en": "R&D Engineer | Airborne Wind Energy Systems",
+        "es": "Ingeniera de I+D | Sistemas de energía eólica aerotransportada"
+      },
+      "location": {
+        "en": "Getafe, Comunidad de Madrid, España · Hybrid",
+        "es": "Getafe, Comunidad de Madrid, España · Híbrido"
+      },
+      "type": {
+        "en": "Full-time",
+        "es": "Jornada completa"
+      },
+      "bullets": [
+        {
+          "en": "Contributed to the design, integration and testing of Airborne Wind Energy Systems (AWES).",
+          "es": "Contribuí al diseño, integración y ensayo de sistemas de energía eólica aerotransportada (AWES)."
+        },
+        {
+          "en": "Supported the preparation and management of technical documentation for R&D activities.",
+          "es": "Apoyé la preparación y gestión de documentación técnica para actividades de I+D."
+        },
+        {
+          "en": "Coordinated with project stakeholders to align technical requirements and delivery timelines.",
+          "es": "Coordiné con las partes interesadas del proyecto la alineación de los requisitos técnicos y los plazos de entrega."
+        },
+        {
+          "en": "Supported testing, validation and continuous improvement activities.",
+          "es": "Apoyé las actividades de ensayo, validación y mejora continua."
+        }
+      ],
+      "skills": [
+        "Project Management",
+        "Aerospace Engineering",
+        "Research and Development (R&D)",
+        "Renewable Energy"
+      ]
+    },
+    {
+      "id": "protecmedia",
+      "company": "Protecmedia",
+      "chartLabel": "Protecmedia",
+      "tone": "lavender",
+      "start": "2020-11",
+      "end": "2021-11",
+      "logo": {
+        "src": "assets/logos/protecmedia.jpg",
+        "width": 256,
+        "height": 256
+      },
+      "title": {
+        "en": "Software Product Consultant",
+        "es": "Consultora de producto software"
+      },
+      "location": {
+        "en": "Madrid, Community of Madrid, Spain · Hybrid",
+        "es": "Madrid, Comunidad de Madrid, España · Híbrido"
+      },
+      "type": {
+        "en": "Full-time",
+        "es": "Jornada completa"
+      },
+      "bullets": [
+        {
+          "en": "Supported software deployment, configuration and onboarding for new clients and partners.",
+          "es": "Apoyé el despliegue, configuración e incorporación de nuevos clientes y socios al software."
+        },
+        {
+          "en": "Managed technical issues and coordinated their resolution with internal teams.",
+          "es": "Gestioné incidencias técnicas y coordiné su resolución con los equipos internos."
+        },
+        {
+          "en": "Created and maintained implementation, product and user documentation.",
+          "es": "Creé y mantuve documentación de implantación, producto y usuario."
+        },
+        {
+          "en": "Maintained regular client communication to provide support, gather feedback and improve product adoption.",
+          "es": "Mantuve una comunicación habitual con los clientes para prestar soporte, recoger feedback y mejorar la adopción del producto."
+        }
+      ],
+      "skills": [
+        "Product Management",
+        "Project Management",
+        "Stakeholder Management",
+        "Software as a Service (SaaS)",
+        "Zoho"
+      ]
+    },
+    {
+      "id": "simulation",
+      "company": "The AKKAdemy",
+      "chartLabel": "AKKA · Simulation",
+      "tone": "sand",
+      "start": "2020-02",
+      "end": "2020-10",
+      "logo": {
+        "src": "assets/logos/akka.png",
+        "width": 400,
+        "height": 400
+      },
+      "title": {
+        "en": "Engine Models and Simulation Engineer",
+        "es": "Ingeniera de modelos de motores y simulación"
+      },
+      "location": {
+        "en": "Toulouse, Occitanie, France · On-site",
+        "es": "Toulouse, Occitania, Francia · Presencial"
+      },
+      "type": {
+        "en": "Full-time",
+        "es": "Jornada completa"
+      },
+      "bullets": [
+        {
+          "en": "Contributed to the definition of requirements and specifications for a flight simulation project.",
+          "es": "Contribuí a la definición de requisitos y especificaciones para un proyecto de simulación de vuelo."
+        },
+        {
+          "en": "Structured system models and variables to support simulator development.",
+          "es": "Estructuré modelos de sistemas y variables para apoyar el desarrollo del simulador."
+        },
+        {
+          "en": "Supported Airbus propulsion simulation activities through model tool updates and familiarisation with engineering procedures and documentation.",
+          "es": "Apoyé las actividades de simulación de propulsión de Airbus mediante la actualización de herramientas de modelado y la familiarización con los procedimientos y la documentación de ingeniería."
+        },
+        {
+          "en": "Worked within established engineering processes in an international aerospace environment.",
+          "es": "Trabajé siguiendo procesos de ingeniería establecidos en un entorno aeroespacial internacional."
+        }
+      ],
+      "skills": [
+        "Safety-critical Systems",
+        "Aerospace Engineering",
+        "Propulsion"
+      ]
+    },
+    {
+      "id": "consultant",
+      "company": "The AKKAdemy",
+      "chartLabel": "AKKA · Consulting",
+      "tone": "sand",
+      "start": "2020-01",
+      "end": "2020-02",
+      "logo": {
+        "src": "assets/logos/akka.png",
+        "width": 400,
+        "height": 400
+      },
+      "title": {
+        "en": "International Engineering Consultant",
+        "es": "Consultora internacional de ingeniería"
+      },
+      "location": {
+        "en": "Geneva, Switzerland · On-site",
+        "es": "Ginebra, Suiza · Presencial"
+      },
+      "type": {
+        "en": "Full-time",
+        "es": "Jornada completa"
+      },
+      "bullets": [
+        {
+          "en": "Completed an international consulting programme focused on project management, agile methodologies and cross-cultural collaboration.",
+          "es": "Completé un programa internacional de consultoría centrado en gestión de proyectos, metodologías ágiles y colaboración intercultural."
+        },
+        {
+          "en": "Participated in consulting, soft-skills and technical workshops.",
+          "es": "Participé en talleres de consultoría, competencias interpersonales y formación técnica."
+        },
+        {
+          "en": "Developed and presented an aerospace innovation project within a multinational team.",
+          "es": "Desarrollé y presenté un proyecto de innovación aeroespacial dentro de un equipo multinacional."
+        }
+      ],
+      "skills": [
+        "Project Management",
+        "Teamwork"
+      ]
+    },
+    {
+      "id": "airbus",
+      "company": "The CT Engineering Group",
+      "chartLabel": "CT · Airbus",
+      "tone": "blue",
+      "start": "2018-01",
+      "end": "2020-01",
+      "logo": {
+        "src": "assets/logos/ct-engineering.png",
+        "width": 256,
+        "height": 255
+      },
+      "title": {
+        "en": "Powerplant Systems Engineer | Secondment to Airbus",
+        "es": "Ingeniera de sistemas de planta motriz | Asignación a Airbus"
+      },
+      "location": {
+        "en": "Getafe, Community of Madrid, Spain · On-site",
+        "es": "Getafe, Comunidad de Madrid, España · Presencial"
+      },
+      "type": {
+        "en": "Full-time",
+        "es": "Jornada completa"
+      },
+      "bullets": [
+        {
+          "en": "Supported Airbus powerplant control systems as an embedded engineer through CT Engineering Group.",
+          "es": "Apoyé los sistemas de control de planta motriz de Airbus como ingeniera integrada en su equipo a través de CT Engineering Group."
+        },
+        {
+          "en": "Contributed to validation and verification activities for software and system modifications.",
+          "es": "Contribuí a las actividades de validación y verificación de modificaciones de software y sistemas."
+        },
+        {
+          "en": "Participated in the definition and review of new system logics and technical requirements with clients and suppliers.",
+          "es": "Participé en la definición y revisión de nuevas lógicas del sistema y requisitos técnicos con clientes y proveedores."
+        },
+        {
+          "en": "Prepared test reports and technical documentation supporting change implementation.",
+          "es": "Preparé informes de ensayos y documentación técnica de apoyo a la implantación de cambios."
+        },
+        {
+          "en": "Supported compliance-related documentation and responses to technical queries.",
+          "es": "Apoyé la documentación relacionada con el cumplimiento normativo y las respuestas a consultas técnicas."
+        }
+      ],
+      "skills": [
+        "Project Management",
+        "Safety-critical Systems",
+        "Requirements Engineering",
+        "Verification & Validation",
+        "Propulsion"
+      ]
+    },
+    {
+      "id": "formecal",
+      "company": "FORMECAL",
+      "chartLabel": "Formecal",
+      "tone": "rose",
+      "start": "2017-07",
+      "end": "2017-10",
+      "logo": {
+        "src": "assets/logos/formecal.jpg",
+        "width": 200,
+        "height": 200
+      },
+      "title": {
+        "en": "Quality Engineering Intern",
+        "es": "Prácticas de ingeniería de calidad"
+      },
+      "location": {
+        "en": "Torrejón de la Calzada, Community of Madrid, Spain · On-site",
+        "es": "Torrejón de la Calzada, Comunidad de Madrid, España · Presencial"
+      },
+      "type": {
+        "en": "Internship",
+        "es": "Prácticas"
+      },
+      "bullets": [
+        {
+          "en": "Prepared First Article Inspection (FAI) reports for precision-machined aeronautical components.",
+          "es": "Preparé informes First Article Inspection (FAI) de componentes aeronáuticos mecanizados de precisión."
+        },
+        {
+          "en": "Analysed and transcribed measurements, tolerances and the inspection equipment used.",
+          "es": "Analicé y transcribí las medidas, tolerancias y equipos de inspección utilizados."
+        },
+        {
+          "en": "Structured report sections according to each component and the manufacturing work performed.",
+          "es": "Estructuré los apartados de los informes según cada componente y los trabajos de fabricación realizados."
+        }
+      ],
+      "skills": [
+        "Aerospace Engineering",
+        "Technical Documentation"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "en": "Risk Assessment",
+      "es": "Evaluación de riesgos",
+      "kind": "risk",
+      "source": "linkedin"
+    },
+    {
+      "en": "Safety Performance Analysis",
+      "es": "Análisis del rendimiento de seguridad",
+      "kind": "risk",
+      "source": "linkedin"
+    },
+    {
+      "en": "Safety Performance Indicators (SPIs)",
+      "es": "Indicadores de rendimiento de seguridad (SPIs)",
+      "kind": "risk",
+      "source": "linkedin"
+    },
+    {
+      "en": "Data Analysis",
+      "es": "Análisis de datos",
+      "kind": "risk",
+      "source": "linkedin"
+    },
+    {
+      "en": "Safety Performance Monitoring",
+      "es": "Seguimiento del rendimiento de seguridad",
+      "kind": "risk",
+      "source": "linkedin"
+    },
+    {
+      "en": "Safety Management Systems (SMS)",
+      "es": "Sistemas de gestión de seguridad (SMS)",
+      "kind": "risk",
+      "source": "linkedin"
+    },
+    {
+      "en": "Risk Modeling",
+      "es": "Modelado de riesgos",
+      "kind": "risk",
+      "source": "linkedin"
+    },
+    {
+      "en": "Barrier Risk Modelling",
+      "es": "Modelado de barreras de riesgo",
+      "kind": "risk",
+      "source": "linkedin"
+    },
+    {
+      "en": "Hazard Identification",
+      "es": "Identificación de peligros",
+      "kind": "risk",
+      "source": "linkedin"
+    },
+    {
+      "en": "Risk Management",
+      "es": "Gestión de riesgos",
+      "kind": "risk",
+      "source": "linkedin"
+    },
+    {
+      "en": "Product Management",
+      "es": "Gestión de producto",
+      "kind": "product",
+      "source": "linkedin"
+    },
+    {
+      "en": "Project Management",
+      "es": "Gestión de proyectos",
+      "kind": "management",
+      "source": "linkedin"
+    },
+    {
+      "en": "Product Strategy",
+      "es": "Estrategia de producto",
+      "kind": "product",
+      "source": "linkedin"
+    },
+    {
+      "en": "Stakeholder Management",
+      "es": "Gestión de partes interesadas",
+      "kind": "management",
+      "source": "linkedin",
+      "reportedRoles": 5
+    },
+    {
+      "en": "Safety-critical Systems",
+      "es": "Sistemas críticos para la seguridad",
+      "kind": "risk",
+      "source": "linkedin"
+    },
+    {
+      "en": "Service Strategy",
+      "es": "Estrategia de servicio",
+      "kind": "product",
+      "source": "linkedin"
+    },
+    {
+      "en": "Product Road Mapping",
+      "es": "Hojas de ruta de producto",
+      "kind": "product",
+      "source": "linkedin"
+    },
+    {
+      "en": "Software as a Service (SaaS)",
+      "es": "Software como servicio (SaaS)",
+      "kind": "product",
+      "source": "linkedin"
+    },
+    {
+      "en": "Global Navigation Satellite System (GNSS)",
+      "es": "Sistema global de navegación por satélite (GNSS)",
+      "kind": "operations",
+      "source": "linkedin"
+    },
+    {
+      "en": "Project Planning",
+      "es": "Planificación de proyectos",
+      "kind": "management",
+      "source": "linkedin"
+    },
+    {
+      "en": "Stakeholder Engagement",
+      "es": "Participación de partes interesadas",
+      "kind": "management",
+      "source": "linkedin"
+    },
+    {
+      "en": "Scope Management",
+      "es": "Gestión del alcance",
+      "kind": "management",
+      "source": "linkedin"
+    },
+    {
+      "en": "Work Breakdown Structure (WBS)",
+      "es": "Estructura de desglose del trabajo (EDT)",
+      "kind": "management",
+      "source": "linkedin"
+    },
+    {
+      "en": "Entrepreneurship",
+      "es": "Emprendimiento",
+      "kind": "product",
+      "source": "linkedin"
+    },
+    {
+      "en": "User Experience (UX)",
+      "es": "Experiencia de usuario (UX)",
+      "kind": "product",
+      "source": "linkedin"
+    },
+    {
+      "en": "Financial Planning",
+      "es": "Planificación financiera",
+      "kind": "product",
+      "source": "linkedin"
+    },
+    {
+      "en": "Personal Finance",
+      "es": "Finanzas personales",
+      "kind": "product",
+      "source": "linkedin"
+    },
+    {
+      "en": "Executive-level Communication",
+      "es": "Comunicación ejecutiva",
+      "kind": "management",
+      "source": "linkedin"
+    },
+    {
+      "en": "EGNOS",
+      "es": "EGNOS",
+      "kind": "operations",
+      "source": "linkedin"
+    },
+    {
+      "en": "Service Evolution",
+      "es": "Evolución del servicio",
+      "kind": "product",
+      "source": "linkedin"
+    },
+    {
+      "en": "Satellite-Based Augmentation Systems (SBAS)",
+      "es": "Sistemas de aumentación basados en satélites (SBAS)",
+      "kind": "operations",
+      "source": "linkedin"
+    },
+    {
+      "en": "Air Navigation",
+      "es": "Navegación aérea",
+      "kind": "operations",
+      "source": "linkedin"
+    },
+    {
+      "en": "Aviation",
+      "es": "Aviación",
+      "kind": "operations",
+      "source": "linkedin"
+    },
+    {
+      "en": "Operational Decision-Making",
+      "es": "Toma de decisiones operativas",
+      "kind": "operations",
+      "source": "linkedin"
+    },
+    {
+      "en": "Contingency Management",
+      "es": "Gestión de contingencias",
+      "kind": "operations",
+      "source": "linkedin"
+    },
+    {
+      "en": "Operational Resilience",
+      "es": "Resiliencia operativa",
+      "kind": "operations",
+      "source": "linkedin"
+    },
+    {
+      "en": "Technical Communication",
+      "es": "Comunicación técnica",
+      "kind": "engineering",
+      "source": "linkedin",
+      "reportedRoles": 6
+    },
+    {
+      "en": "Aerospace Engineering",
+      "es": "Ingeniería aeroespacial",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "Product Analytics",
+      "es": "Analítica de producto",
+      "kind": "product",
+      "source": "linkedin"
+    },
+    {
+      "en": "Procedure Development",
+      "es": "Desarrollo de procedimientos",
+      "kind": "operations",
+      "source": "linkedin"
+    },
+    {
+      "en": "Technical Documentation",
+      "es": "Documentación técnica",
+      "kind": "engineering",
+      "source": "linkedin",
+      "reportedRoles": 3
+    },
+    {
+      "en": "Requirements Engineering",
+      "es": "Ingeniería de requisitos",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "Verification & Validation",
+      "es": "Validación y verificación",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "Systems Engineering",
+      "es": "Ingeniería de sistemas",
+      "kind": "engineering",
+      "source": "linkedin",
+      "reportedRoles": 3
+    },
+    {
+      "en": "Model-based Systems Engineering (MBSE)",
+      "es": "Ingeniería de sistemas basada en modelos (MBSE)",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "SysML",
+      "es": "SysML",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "MagicGrid",
+      "es": "MagicGrid",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "Unified Modeling Language (UML)",
+      "es": "Lenguaje unificado de modelado (UML)",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "3DEXPERIENCE",
+      "es": "3DEXPERIENCE",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "Research and Development (R&D)",
+      "es": "Investigación y desarrollo (I+D)",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "Renewable Energy",
+      "es": "Energías renovables",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "Propulsion",
+      "es": "Propulsión",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "Software Development",
+      "es": "Desarrollo de software",
+      "kind": "technology",
+      "source": "linkedin"
+    },
+    {
+      "en": "Mobile Application Development",
+      "es": "Desarrollo de aplicaciones móviles",
+      "kind": "technology",
+      "source": "linkedin"
+    },
+    {
+      "en": "Zoho",
+      "es": "Zoho",
+      "kind": "technology",
+      "source": "linkedin"
+    },
+    {
+      "en": "Sustainability",
+      "es": "Sostenibilidad",
+      "kind": "engineering",
+      "source": "linkedin"
+    },
+    {
+      "en": "Teamwork",
+      "es": "Trabajo en equipo",
+      "kind": "management",
+      "source": "linkedin",
+      "reportedRoles": 4
+    },
+    {
+      "en": "Time Management",
+      "es": "Gestión del tiempo",
+      "kind": "management",
+      "source": "linkedin",
+      "reportedRoles": 2
+    },
+    {
+      "en": "Cross-Functional Coordination",
+      "es": "Coordinación transversal",
+      "kind": "management",
+      "source": "cv"
+    },
+    {
+      "en": "International Collaboration",
+      "es": "Colaboración internacional",
+      "kind": "management",
+      "source": "cv"
+    }
+  ],
+  "coreExpertise": [
+    {
+      "skill": "Global Navigation Satellite System (GNSS)",
+      "label": "GNSS"
+    },
+    "EGNOS",
+    {
+      "skill": "Safety-critical Systems",
+      "label": "Safety-Critical Services"
+    },
+    "Service Evolution",
+    "Contingency Management",
+    "Operational Decision-Making",
+    {
+      "skill": "Product Strategy",
+      "label": "Product & Service Strategy"
+    },
+    {
+      "skill": "Product Road Mapping",
+      "label": "Roadmapping"
+    },
+    "Technical Communication",
+    "Project Management",
+    "Stakeholder Management"
+  ],
+  "topSkills": [
+    "Global Navigation Satellite System (GNSS)",
+    "Contingency Management",
+    "Stakeholder Management",
+    "Product Strategy",
+    "Operational Decision-Making"
+  ],
+  "skillGroups": [
+    {
+      "domain": "product",
+      "icon": "↗",
+      "title": {
+        "en": "Product & Service Strategy",
+        "es": "Estrategia de producto y servicio"
+      },
+      "skills": [
+        "Product Management",
+        "Product Strategy",
+        "Service Strategy",
+        "Product Road Mapping",
+        "Software as a Service (SaaS)",
+        "Entrepreneurship",
+        "User Experience (UX)",
+        "Financial Planning",
+        "Personal Finance",
+        "Service Evolution",
+        "Product Analytics"
+      ]
+    },
+    {
+      "domain": "management",
+      "icon": "△",
+      "title": {
+        "en": "Leadership & Project Management",
+        "es": "Liderazgo y gestión de proyectos"
+      },
+      "skills": [
+        "Project Management",
+        "Stakeholder Management",
+        "Project Planning",
+        "Stakeholder Engagement",
+        "Scope Management",
+        "Work Breakdown Structure (WBS)",
+        "Executive-level Communication",
+        "Teamwork",
+        "Time Management"
+      ]
+    },
+    {
+      "domain": "operations",
+      "icon": "⌖",
+      "title": {
+        "en": "GNSS & Operations",
+        "es": "GNSS y operaciones"
+      },
+      "skills": [
+        "Global Navigation Satellite System (GNSS)",
+        "EGNOS",
+        "Satellite-Based Augmentation Systems (SBAS)",
+        "Air Navigation",
+        "Aviation",
+        "Operational Decision-Making",
+        "Contingency Management",
+        "Operational Resilience",
+        "Procedure Development"
+      ]
+    },
+    {
+      "domain": "risk",
+      "icon": "◇",
+      "title": {
+        "en": "Safety & Risk Management",
+        "es": "Seguridad y gestión de riesgos"
+      },
+      "skills": [
+        "Risk Assessment",
+        "Safety Performance Analysis",
+        "Safety Performance Indicators (SPIs)",
+        "Data Analysis",
+        "Safety Performance Monitoring",
+        "Safety Management Systems (SMS)",
+        "Risk Modeling",
+        "Barrier Risk Modelling",
+        "Hazard Identification",
+        "Risk Management",
+        "Safety-critical Systems"
+      ]
+    },
+    {
+      "domain": "engineering",
+      "icon": "⊞",
+      "title": {
+        "en": "Engineering & Communication",
+        "es": "Ingeniería y comunicación"
+      },
+      "skills": [
+        "Technical Communication",
+        "Aerospace Engineering",
+        "Technical Documentation",
+        "Requirements Engineering",
+        "Verification & Validation",
+        "Systems Engineering",
+        "Model-based Systems Engineering (MBSE)",
+        "SysML",
+        "MagicGrid",
+        "Unified Modeling Language (UML)",
+        "3DEXPERIENCE",
+        "Research and Development (R&D)",
+        "Renewable Energy",
+        "Propulsion",
+        "Sustainability"
+      ]
+    },
+    {
+      "domain": "technology",
+      "icon": "⌘",
+      "title": {
+        "en": "Software & Technology",
+        "es": "Software y tecnología"
+      },
+      "skills": [
+        "Software Development",
+        "Mobile Application Development",
+        "Zoho"
+      ]
+    }
+  ],
+  "additionalSkills": [
+    "Cross-Functional Coordination",
+    "International Collaboration"
+  ],
+  "languages": [
+    {
+      "name": {
+        "en": "Spanish",
+        "es": "Español"
+      },
+      "level": {
+        "en": "Native or Bilingual Proficiency",
+        "es": "Competencia nativa o bilingüe"
+      }
+    },
+    {
+      "name": {
+        "en": "English",
+        "es": "Inglés"
+      },
+      "level": {
+        "en": "Full Professional Proficiency",
+        "es": "Competencia profesional completa"
+      }
+    },
+    {
+      "name": {
+        "en": "French",
+        "es": "Francés"
+      },
+      "level": {
+        "en": "Limited Working Proficiency",
+        "es": "Competencia laboral limitada"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "cuentum-project",
+      "name": "Cuentum",
+      "url": "https://cuentum.app/",
+      "domain": "cuentum.app",
+      "figure": "Fig. 01 · Product",
+      "image": {
+        "src": "assets/logos/cuentum-wordmark.png",
+        "width": 520,
+        "height": 170
+      },
+      "eyebrow": {
+        "en": "Founder · Fintech",
+        "es": "Fundadora · Fintech"
+      },
+      "description": {
+        "en": "Personal finance planning and organization without connecting bank accounts.",
+        "es": "Planificación y organización de finanzas personales sin conexión bancaria."
+      },
+      "tags": [
+        {
+          "en": "Product strategy",
+          "es": "Estrategia de producto"
+        },
+        {
+          "en": "Fintech",
+          "es": "Fintech"
+        },
+        {
+          "en": "Entrepreneurship",
+          "es": "Emprendimiento"
+        }
+      ],
+      "cta": {
+        "en": "Visit Cuentum ↗",
+        "es": "Visitar Cuentum ↗"
+      }
+    },
+    {
+      "id": "digital-studio-project",
+      "name": "Sara Pascual Digital Studio",
+      "url": "https://sarapascualstudio.com/",
+      "domain": "sarapascualstudio.com",
+      "figure": "Fig. 02 · Studio",
+      "image": {
+        "src": "assets/logos/studio-sp.png",
+        "width": 256,
+        "height": 256
+      },
+      "eyebrow": {
+        "en": "Personal project · Digital entrepreneurship",
+        "es": "Proyecto personal · Emprendimiento digital"
+      },
+      "description": {
+        "en": "An independent personal initiative exploring how ideas become useful digital products, through strategy, design and software.",
+        "es": "Una iniciativa personal independiente para explorar cómo convertir ideas en productos digitales útiles mediante estrategia, diseño y software."
+      },
+      "tags": [
+        {
+          "en": "Personal project",
+          "es": "Proyecto personal"
+        },
+        {
+          "en": "Digital products",
+          "es": "Productos digitales"
+        },
+        {
+          "en": "Entrepreneurship",
+          "es": "Emprendimiento"
+        }
+      ],
+      "cta": {
+        "en": "Visit the Digital Studio ↗",
+        "es": "Visitar Digital Studio ↗"
+      },
+      "personal": true
+    }
+  ]
+}

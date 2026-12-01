@@ -1,5 +1,9 @@
 # Instrucciones para agentes
 
+## Contenido del CV: fuente única
+
+El contenido está en `data/cv.json` e `index.html` lo genera `scripts/build.mjs`. No edites el contenido directamente en `index.html`: cambia los datos o la plantilla de `scripts/build.mjs` y regenera con `node scripts/build.mjs`. La GitHub Action «Generar CV» regenera y publica en cada push a `main` y el día 1 de cada mes. Si cambias `assets/site.js` o `assets/site.css`, sube `JS_VERSION` o `CSS_VERSION` en `scripts/build.mjs`.
+
 ## Regla global de UX — Diez principios de interfaz (CEO, 30/11/2026 · STU-67)
 
 Son criterios de aceptación de cualquier cambio que cree o modifique interfaz. Se comprueban a 390 px (móvil), 820 px (tablet) y 1440 px (ordenador). Un criterio solo se da por cumplido tras observar el comportamiento real (Playwright con medición del DOM, o dispositivo). Leer el código no basta; si no se ha podido observar, se informa «NO VERIFICADO». Si un principio no aplica a una pantalla, se indica «NO APLICA» y el motivo.
