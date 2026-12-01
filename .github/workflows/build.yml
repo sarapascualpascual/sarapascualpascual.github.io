@@ -1,0 +1,53 @@
+name: Generar CV
+
+# Regenera index.html a partir de data/cv.json:
+# - en cada push a main que toque los datos, el generador o los assets;
+# - el día 1 de cada mes, para que los puestos actuales («Present») avancen solos;
+# - a mano desde la pestaña Actions.
+# En los pull requests solo valida los datos (no publica nada).
+on:
+  push:
+    branches: [main]
+    paths: ['data/**', 'scripts/**', 'assets/**', '.github/workflows/build.yml']
+  pull_request:
+    paths: ['data/**', 'scripts/**', 'assets/**', '.github/workflows/build.yml']
+  schedule:
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: build-cv
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validar datos y generar index.html
+        env:
+          TZ: Europe/Madrid
+        run: node scripts/build.mjs
+      - name: Publicar si ha cambiado
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- index.html; then
+            echo "index.html ya estaba al día."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Regenera index.html desde data/cv.json"
+          git push
+          # Los push hechos con GITHUB_TOKEN no siempre disparan Pages: se pide la publicación explícitamente.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent
